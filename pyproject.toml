@@ -1,0 +1,12 @@
+[project]
+name = "comsim"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "commonroad-drivability-checker>=2025.4.0",
+    "commonroad-io>=2024.3",
+    "commonroad-route-planner>=2025.1.0",
+    "commonroad-scenario-designer>=0.8.5",
+]
